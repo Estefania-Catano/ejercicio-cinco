@@ -1,0 +1,63 @@
+.layout {
+  display: flex;
+  height: 100vh;
+  gap: 20px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+
+.uno {
+  width: 25%;
+  background: #e6e6e6;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+
+.right {
+  width: 75%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+
+.dos {
+  height: 60%;
+  background: #e6e6e6;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+
+.cards {
+  display: flex;
+  gap: 20px;
+}
+
+
+.card {
+  flex: 1;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #ccc;
+}
+
+.card-top {
+  background: #d9d9d9;
+  padding: 30%;
+  text-align: center;
+  font-weight: bold;
+}
+
+.card-bottom {
+  padding: 10%;
+  text-align: center;
+}
